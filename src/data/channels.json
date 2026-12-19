@@ -3278,7 +3278,7 @@
       "platform": "HLS",
       "quality": "auto",
       "officialUrl": "https://www.hightv.gr/",
-      "healthFailures": 0,
+      "healthFailures": 1,
       "availability": "online",
       "availabilityCheckedAt": "2026-08-12T20:22:05.941Z"
     },
@@ -7288,9 +7288,9 @@
       "format": "hls",
       "platform": "HLS",
       "quality": "auto",
-      "healthFailures": 1,
-      "availability": "online",
-      "availabilityCheckedAt": "2026-10-21T18:08:31.839Z"
+      "healthFailures": 2,
+      "availability": "offline",
+      "availabilityCheckedAt": "2026-12-19T07:31:57.351Z"
     },
     {
       "id": "RTI-Calabria.IT",
