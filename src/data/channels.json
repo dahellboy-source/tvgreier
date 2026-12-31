@@ -480,9 +480,9 @@
       "platform": "HLS",
       "quality": "sd",
       "officialUrl": "https://rtv-hb.com/",
-      "healthFailures": 1,
-      "availability": "online",
-      "availabilityCheckedAt": "2026-12-31T10:31:38.437Z"
+      "healthFailures": 2,
+      "availability": "offline",
+      "availabilityCheckedAt": "2026-12-31T23:30:20.559Z"
     },
     {
       "id": "RTVZenica.ba",
@@ -3117,7 +3117,7 @@
       "format": "external",
       "platform": "Ekstern kilde",
       "quality": "auto",
-      "healthFailures": 0,
+      "healthFailures": 1,
       "availability": "online",
       "availabilityCheckedAt": "2026-12-29T12:57:27.347Z"
     },
@@ -3220,7 +3220,7 @@
       "format": "external",
       "platform": "Ekstern kilde",
       "quality": "auto",
-      "healthFailures": 1,
+      "healthFailures": 0,
       "availability": "online",
       "availabilityCheckedAt": "2026-08-14T17:54:41.165Z"
     },
@@ -3364,7 +3364,7 @@
       "format": "hls",
       "platform": "HLS",
       "quality": "auto",
-      "healthFailures": 0,
+      "healthFailures": 1,
       "availability": "online",
       "availabilityCheckedAt": "2026-12-29T12:57:27.347Z"
     },
@@ -3452,7 +3452,7 @@
       "platform": "HLS",
       "quality": "auto",
       "officialUrl": "https://www.neatv.gr/",
-      "healthFailures": 1,
+      "healthFailures": 0,
       "availability": "online",
       "availabilityCheckedAt": "2026-12-30T16:34:20.767Z"
     },
@@ -4425,9 +4425,9 @@
       "platform": "HLS",
       "quality": "auto",
       "officialUrl": "https://vasarhelyitelevizio.hu/",
-      "healthFailures": 2,
-      "availability": "offline",
-      "availabilityCheckedAt": "2026-12-02T10:19:07.369Z"
+      "healthFailures": 0,
+      "availability": "online",
+      "availabilityCheckedAt": "2026-12-31T23:30:20.559Z"
     },
     {
       "id": "VTVFuzesabony.hu",
@@ -10903,7 +10903,7 @@
       "platform": "HLS",
       "quality": "auto",
       "officialUrl": "https://yk24.ru/",
-      "healthFailures": 1,
+      "healthFailures": 0,
       "availability": "online",
       "availabilityCheckedAt": "2026-12-30T22:29:01.804Z"
     },
@@ -11356,9 +11356,9 @@
       "platform": "HLS",
       "quality": "auto",
       "officialUrl": "https://tv.suspilne.media/",
-      "healthFailures": 1,
-      "availability": "online",
-      "availabilityCheckedAt": "2026-07-18T00:02:00.903Z"
+      "healthFailures": 2,
+      "availability": "offline",
+      "availabilityCheckedAt": "2026-12-31T23:30:20.559Z"
     },
     {
       "id": "PervyygorodskoyOdessa.ua",
@@ -11385,9 +11385,9 @@
       "platform": "HLS",
       "quality": "auto",
       "officialUrl": "https://suspilne.media/culture/",
-      "healthFailures": 1,
-      "availability": "online",
-      "availabilityCheckedAt": "2026-07-18T00:02:00.903Z"
+      "healthFailures": 2,
+      "availability": "offline",
+      "availabilityCheckedAt": "2026-12-31T23:30:20.559Z"
     },
     {
       "id": "TelekanalRAI.ua",
@@ -11459,9 +11459,9 @@
       "platform": "HLS",
       "quality": "auto",
       "officialUrl": "https://tv.kyiv.media/",
-      "healthFailures": 1,
-      "availability": "online",
-      "availabilityCheckedAt": "2026-07-18T00:02:00.903Z"
+      "healthFailures": 2,
+      "availability": "offline",
+      "availabilityCheckedAt": "2026-12-31T23:30:20.559Z"
     },
     {
       "id": "SuspilneKyiv.ua",
@@ -11474,9 +11474,9 @@
       "platform": "HLS",
       "quality": "auto",
       "officialUrl": "https://central.suspilne.media/",
-      "healthFailures": 1,
-      "availability": "online",
-      "availabilityCheckedAt": "2026-07-18T00:02:00.903Z"
+      "healthFailures": 2,
+      "availability": "offline",
+      "availabilityCheckedAt": "2026-12-31T23:30:20.559Z"
     },
     {
       "id": "SuspilneKrym.ua",
@@ -11489,9 +11489,9 @@
       "platform": "HLS",
       "quality": "auto",
       "officialUrl": "https://crimea.suspilne.media/",
-      "healthFailures": 1,
-      "availability": "online",
-      "availabilityCheckedAt": "2026-07-18T00:02:00.903Z"
+      "healthFailures": 2,
+      "availability": "offline",
+      "availabilityCheckedAt": "2026-12-31T23:30:20.559Z"
     },
     {
       "id": "Ternopil1.ua",
