@@ -3176,7 +3176,7 @@
       "platform": "Ekstern kilde",
       "quality": "auto",
       "officialUrl": "https://www.ertsports.gr/",
-      "healthFailures": 0,
+      "healthFailures": 1,
       "availability": "online",
       "availabilityCheckedAt": "2026-12-25T21:16:03.872Z"
     },
@@ -3364,9 +3364,9 @@
       "format": "hls",
       "platform": "HLS",
       "quality": "auto",
-      "healthFailures": 2,
-      "availability": "offline",
-      "availabilityCheckedAt": "2027-01-01T03:59:14.706Z"
+      "healthFailures": 0,
+      "availability": "online",
+      "availabilityCheckedAt": "2027-01-01T20:22:19.731Z"
     },
     {
       "id": "lychnostv.gr",
@@ -3452,7 +3452,7 @@
       "platform": "HLS",
       "quality": "auto",
       "officialUrl": "https://www.neatv.gr/",
-      "healthFailures": 0,
+      "healthFailures": 1,
       "availability": "online",
       "availabilityCheckedAt": "2026-12-30T16:34:20.767Z"
     },
@@ -6350,7 +6350,7 @@
       "platform": "HLS",
       "quality": "auto",
       "officialUrl": "https://nuovatv.net/",
-      "healthFailures": 0,
+      "healthFailures": 1,
       "availability": "online",
       "availabilityCheckedAt": "2027-01-01T12:29:56.176Z"
     },
@@ -8737,9 +8737,9 @@
       "format": "hls",
       "platform": "HLS",
       "quality": "auto",
-      "healthFailures": 1,
-      "availability": "online",
-      "availabilityCheckedAt": "2026-12-14T06:42:23.483Z"
+      "healthFailures": 2,
+      "availability": "offline",
+      "availabilityCheckedAt": "2027-01-01T20:22:19.731Z"
     },
     {
       "id": "TGNorba24.it",
@@ -10346,9 +10346,9 @@
       "format": "hls",
       "platform": "HLS",
       "quality": "auto",
-      "healthFailures": 1,
-      "availability": "online",
-      "availabilityCheckedAt": "2026-09-30T20:14:41.000Z"
+      "healthFailures": 2,
+      "availability": "offline",
+      "availabilityCheckedAt": "2027-01-01T20:22:19.731Z"
     },
     {
       "id": "Bashkortostan24.ru",
